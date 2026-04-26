@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #1a1a1a; /* Dark Elegant Background */
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Heart Container */
+        .heart-btn {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            background-color: #ff4d6d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transform: rotate(-45deg);
+            animation: beat 1.2s infinite;
+            box-shadow: 0 0 40px #ff4d6d;
+            border: none;
+            text-decoration: none;
+        }
+
+        .heart-btn::before, .heart-btn::after {
+            content: "";
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background-color: #ff4d6d;
+            border-radius: 50%;
+        }
+
+        .heart-btn::before { top: -100px; left: 0; }
+        .heart-btn::after { left: 100px; top: 0; }
+
+        /* Heart Text */
+        .heart-btn span {
+            transform: rotate(45deg);
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            z-index: 1;
+        }
+
+        @keyframes beat {
+            0% { transform: rotate(-45deg) scale(1); }
+            50% { transform: rotate(-45deg) scale(1.1); }
+            100% { transform: rotate(-45deg) scale(1); }
+        }
+
+        /* Floating particles background (Simple) */
+        .bg-hearts {
+            position: absolute;
+            color: rgba(255, 77, 109, 0.3);
+            font-size: 20px;
+            animation: float 5s linear infinite;
+        }
+
+        @keyframes float {
+            from { transform: translateY(100vh); }
+            to { transform: translateY(-10vh); }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="index1.html" class="heart-btn">
+        <span>Enter My Heart</span>
+    </a>
+
+</body>
+</html>
